@@ -1,142 +1,19 @@
-👋 Hi, I’m Soumyajit Dutta
 
-🎓 Cybersecurity Student | Backend Developer | Security Enthusiast
-🔐 Passionate about building secure systems and protecting digital infrastructure
+# 💫 About Me:
+🔭 I’m currently working on Backend Development<br>👯 I’m looking to collaborate on Cyber Security Development <br>🤝 I’m looking for help with Machine Learning<br>🌱 I’m currently learning Agentic Ai<br>💬 Ask me about <br>⚡ Fun fact
 
-🚀 About Me
 
-I am an aspiring Backend Developer and Cybersecurity student, currently pursuing a Bachelor of Science in Cyber Security at Guru Nanak Institute of Technology.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/soumyajit-dutta2005) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:soumyajitofficial98@gmail.com) 
 
-I have hands-on experience in vulnerability analysis, penetration testing, secure coding, and network security. I enjoy building security-focused tools, analyzing threats, and working on real-world cybersecurity problems. I thrive in collaborative environments and am continuously learning to strengthen my technical and security expertise.
+# 💻 Tech Stack:
+![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=soumyajit-cys&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=soumyajit-cys&theme=highcontrast&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=soumyajit-cys&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-🎓 Education
+---
+[![](https://komarev.com/ghpvc/?username=soumyajit-cys&icon=0&color=0)](https://visitcount.itsvg.in)
 
-Bachelor of Science (B.Sc.) – Cyber Security
-Guru Nanak Institute of Technology
-📅 May 2024 – Present
-Specialization: Cyber Security
-
-Higher Secondary Education (Commerce)
-Bholananda National Vidyalaya
-📅 April 2017 – March 2024
-
-🧑‍💻 Work Experience
-Cybersecurity Intern
-
-Prodigy Infotech — West Bengal, India
-📅 July 2025 – July 2025
-
-Conducted penetration testing and vulnerability assessments
-
-Implemented ethical hacking techniques in simulated environments
-
-Worked with real-world cybersecurity tools and methodologies
-
-Gained practical exposure to applied security concepts
-
-🛠️ Technical Skills
-Cybersecurity & Systems
-
-Vulnerability Assessment & Penetration Testing
-
-Secure Coding Practices
-
-Security Architecture
-
-Firewall Configuration
-
-Cryptography
-
-VPNs & Remote Access
-
-Malware & Virus Monitoring
-
-Operating Systems Security
-
-Security Metrics & Incident Handling
-
-Development & Tools
-
-Backend Development
-
-Network Packet Analysis
-
-Secure Application Design
-
-Ethical Hacking Tools
-
-Team Collaboration
-
-📌 Featured Projects
-🔐 Cybersecurity Tools
-
-Network Vulnerability Scanner
-Identifies weaknesses in network configurations and services.
-
-Website Vulnerability Scanner
-Detects common web vulnerabilities for security assessment.
-
-Network Packet Analyzer
-Analyzes network packets to identify suspicious activity.
-
-Windows Virus Scanner
-Scans critical system locations and compares file hashes and filenames against a malware database.
-
-Simple Keylogger (Educational Purpose)
-Demonstrates how keystroke logging works for security awareness.
-
-Password Strength Checker
-Evaluates password robustness against common attack patterns.
-
-🔒 Cryptography & Security Concepts
-
-Pixel Manipulation for Image Encryption
-Implements encryption using pixel-level transformations.
-
-Caesar Cipher Implementation
-A basic cryptographic encoding technique.
-
-💻 Full-Stack Development
-
-CodeCollab
-A full-stack web application enabling real-time code collaboration with:
-
-Live coding environment
-
-Integrated AI assistant for code completion, debugging, and optimization
-
-🌐 Profiles & Contact
-
-GitHub: https://github.com/soumyajit-cys
-
-LinkedIn: https://www.linkedin.com/in/soumyajit-dutta2005/
-
-Email: soumyajitofficial98@gmail.com
-
-Phone: +91 8100691984
-
-🌱 Currently Learning
-
-Advanced Backend Security
-
-Secure API Design
-
-Malware Analysis
-
-Real-time Systems Security
-
-Cloud & Infrastructure Security
-
-🤝 Open to Opportunities
-
-I am actively looking for:
-
-Cybersecurity Internships
-
-Backend Development Roles
-
-Security Research Opportunities
-
-Open-source collaborations
-
-Feel free to connect or collaborate!
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
